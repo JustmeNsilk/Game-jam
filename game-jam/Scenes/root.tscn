@@ -1,13 +1,27 @@
 [gd_scene format=3 uid="uid://cdem6ua6ekk8a"]
 
 [ext_resource type="Script" uid="uid://b33c0o5546e7x" path="res://Scripts/root.gd" id="1_i04dx"]
+[ext_resource type="Shader" uid="uid://0gyvh3yap1w" path="res://Shader/map_shader.gdshader" id="2_c3mwy"]
 [ext_resource type="Script" uid="uid://cd24mmljkc3hv" path="res://Scripts/country.gd" id="2_vnucn"]
+[ext_resource type="Texture2D" uid="uid://barq67eed08is" path="res://icon.svg" id="3_4g5cr"]
 [ext_resource type="PackedScene" uid="uid://b08yyjtfkudg" path="res://Scenes/building.tscn" id="3_c3mwy"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_c3mwy"]
+shader = ExtResource("2_c3mwy")
+shader_parameter/original_east = PackedColorArray(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+shader_parameter/original_west = PackedColorArray(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+shader_parameter/red = PackedColorArray(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+shader_parameter/blue = PackedColorArray(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
 
 [node name="Game-Jam" type="Node" unique_id=1569792472]
 script = ExtResource("1_i04dx")
 
 [node name="Map" type="Node2D" parent="." unique_id=1995310775]
+
+[node name="Sprite2D" type="Sprite2D" parent="Map" unique_id=753691967]
+material = SubResource("ShaderMaterial_c3mwy")
+position = Vector2(126, 395)
+texture = ExtResource("3_4g5cr")
 
 [node name="West" type="Node2D" parent="Map" unique_id=438509445]
 script = ExtResource("2_vnucn")
@@ -39,21 +53,22 @@ building_type = "Factory"
 [node name="Building8" parent="Map/West" unique_id=141673637 instance=ExtResource("3_c3mwy")]
 position = Vector2(290, 309)
 building_type = "Factory"
+leaning_percent = 61.0
 
 [node name="Building9" parent="Map/West" unique_id=2058454834 instance=ExtResource("3_c3mwy")]
 position = Vector2(127, 82)
 building_type = "School"
-leaning_percent = 100
+leaning_percent = 100.0
 
 [node name="Building10" parent="Map/West" unique_id=1127956395 instance=ExtResource("3_c3mwy")]
 position = Vector2(464, 149)
 building_type = "School"
-leaning_percent = 100
+leaning_percent = 100.0
 
 [node name="Building11" parent="Map/West" unique_id=1498014257 instance=ExtResource("3_c3mwy")]
 position = Vector2(542, 335)
 building_type = "School"
-leaning_percent = 100
+leaning_percent = 100.0
 
 [node name="East" type="Node2D" parent="Map" unique_id=1493310073]
 script = ExtResource("2_vnucn")
