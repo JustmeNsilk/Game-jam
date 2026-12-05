@@ -1,0 +1,86 @@
+[gd_scene format=3 uid="uid://dogep4ho2si42"]
+
+[ext_resource type="Script" uid="uid://ck5lhittkg3i3" path="res://ButtonL2.gd" id="1_pi1ig"]
+[ext_resource type="Texture2D" uid="uid://c3gkueatw7mpp" path="res://Assets/Spritesheets/Boutons/spritesheet_Bouton2.png" id="2_c2rxr"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yxok2"]
+atlas = ExtResource("2_c2rxr")
+region = Rect2(0, 0, 1920, 1080)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u62k7"]
+atlas = ExtResource("2_c2rxr")
+region = Rect2(1920, 0, 1920, 1080)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4eaia"]
+atlas = ExtResource("2_c2rxr")
+region = Rect2(3840, 0, 1920, 1080)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eyokw"]
+atlas = ExtResource("2_c2rxr")
+region = Rect2(0, 1080, 1920, 1080)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_41y73"]
+atlas = ExtResource("2_c2rxr")
+region = Rect2(1920, 1080, 1920, 1080)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3h37r"]
+atlas = ExtResource("2_c2rxr")
+region = Rect2(3840, 1080, 1920, 1080)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u3ofa"]
+atlas = ExtResource("2_c2rxr")
+region = Rect2(0, 2160, 1920, 1080)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_5c1er"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yxok2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u62k7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4eaia")
+}],
+"loop": 0,
+"name": &"Press",
+"speed": 32.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eyokw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_41y73")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3h37r")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u3ofa")
+}],
+"loop": 0,
+"name": &"Release",
+"speed": 32.0
+}]
+
+[node name="Node" type="Node" unique_id=760858121]
+script = ExtResource("1_pi1ig")
+
+[node name="AnimatedSpriteButtonL2" type="AnimatedSprite2D" parent="." unique_id=1599730945]
+scale = Vector2(0.6, 0.6)
+sprite_frames = SubResource("SpriteFrames_5c1er")
+animation = &"Press"
+offset = Vector2(960, 540)
+
+[node name="Button" type="Button" parent="." unique_id=45283496]
+modulate = Color(1, 1, 1, 0)
+self_modulate = Color(1, 1, 1, 0)
+offset_left = 323.0
+offset_top = 542.0
+offset_right = 482.0
+offset_bottom = 606.0
+
+[connection signal="button_down" from="Button" to="." method="_on_button_button_down"]
+[connection signal="button_up" from="Button" to="." method="_on_button_button_up"]
