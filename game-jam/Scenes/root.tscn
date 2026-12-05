@@ -1,6 +1,9 @@
 [gd_scene format=3 uid="uid://ci21xuu5n0c8a"]
 
+[ext_resource type="Script" uid="uid://b33c0o5546e7x" path="res://Scripts/root.gd" id="1_i04dx"]
+
 [node name="Game-Jam" type="Node" unique_id=1569792472]
+script = ExtResource("1_i04dx")
 
 [node name="Map" type="Node2D" parent="." unique_id=1995310775]
 

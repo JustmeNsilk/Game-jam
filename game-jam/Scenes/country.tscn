@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://d34yi187up08f"]
+
+[ext_resource type="Script" uid="uid://cd24mmljkc3hv" path="res://Scripts/country.gd" id="1_fypxr"]
+[ext_resource type="PackedScene" uid="uid://b08yyjtfkudg" path="res://Scenes/building.tscn" id="2_ra058"]
+
+[node name="Country" type="Node2D" unique_id=1745399436]
+script = ExtResource("1_fypxr")
+
+[node name="Building" parent="." unique_id=368661231 instance=ExtResource("2_ra058")]

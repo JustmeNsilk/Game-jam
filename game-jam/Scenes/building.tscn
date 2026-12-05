@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://b08yyjtfkudg"]
+
+[ext_resource type="Script" uid="uid://beseydblixp3" path="res://Scripts/building.gd" id="1_avus0"]
+
+[node name="Building" type="Node2D" unique_id=368661231]
+script = ExtResource("1_avus0")
+building_type = "School"
