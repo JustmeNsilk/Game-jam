@@ -1,21 +1,27 @@
 extends Node2D
 
 @export_enum("Military", "Factory", "School") var building_type: String
+@export_range(0, 100, 1) var leaning_percent : int
 
-var update_frequency : float = 1
 @onready var next_update : float = Time.get_unix_time_from_system() + update_frequency
-
-var leaning_percent : float = 0
+var update_frequency : float = 1
 const swing_speed : float = 2
 
-const COLOUR_BLUE : PackedColorArray = [Color(0xff0000ff), Color(0x00ff00ff), Color(0x0000ffff), Color(0xff0000ff), Color(0x00ff00ff), Color(0x0000ffff)]
-const COLOUR_RED : PackedColorArray = [Color(0xff0000ff), Color(0x00ff00ff), Color(0x0000ffff)]
 
-func _process(delta: float) -> void:
-	if (Time.get_unix_time_from_system() >= next_update):
+func _ready() -> void:
+	$Sprite2D.set_instance_shader_parameter("colour_index", leaning_percent > 50)
+	if (building_type == "Military"):
+		$Sprite2D.region_rect.position =  Vector2(256, 256)
+	if (building_type == "Factory"):
+		$Sprite2D.region_rect.position =  Vector2(512, 0)
+	if (building_type == "School"):
+		$Sprite2D.region_rect.position =  Vector2(0, 0)
+
+func _process(_delta: float) -> void:
+	if (Time.get_unix_time_from_system() >= next_update && building_type):
 		next_update = Time.get_unix_time_from_system() + update_frequency
 		Callable(self, building_type).call()
-	$Sprite2D.material.set_shader_parameter("replace", COLOUR_BLUE if leaning_percent > 50 else COLOUR_RED)
+	$Sprite2D.set_instance_shader_parameter("colour_index", leaning_percent > 50)
 
 func Military() -> void:
 	leaning_percent += randf_range(-swing_speed, (100-leaning_percent)/100*swing_speed)

@@ -8,7 +8,6 @@ const swing_max_chance : int = 25
 
 func _ready() -> void:
 	leaning_blue = Get_Leaning_Percent() > 50
-	print(leaning_blue)
 
 func _process(delta: float) -> void:
 	leaning_percent = Get_Leaning_Percent()

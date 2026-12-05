@@ -1,18 +1,43 @@
 [gd_scene format=3 uid="uid://b08yyjtfkudg"]
 
 [ext_resource type="Script" uid="uid://beseydblixp3" path="res://Scripts/building.gd" id="1_avus0"]
-[ext_resource type="Shader" uid="uid://bht477b8tlpdt" path="res://Shader/leaning.gdshader" id="2_uj2qm"]
-[ext_resource type="Texture2D" uid="uid://barq67eed08is" path="res://icon.svg" id="3_amr18"]
+[ext_resource type="Texture2D" uid="uid://ck8q1juvbvcu2" path="res://Assets/Spritesheets/Pions_pictos/spritesheet_Pions_pictos.png" id="3_amr18"]
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_l1bwp"]
-shader = ExtResource("2_uj2qm")
-shader_parameter/original = PackedColorArray(0.2784314, 0.54901963, 0.7490196, 1, 0.25490198, 0.2509804, 0.25882354, 1, 0.21176471, 0.23921569, 0.32156864, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
-shader_parameter/replace = PackedColorArray(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+[sub_resource type="Shader" id="Shader_uj2qm"]
+code = "shader_type canvas_item;
+
+const int colour_count = 6;
+instance uniform bool colour_index = false;
+uniform vec4[colour_count] original : source_color;
+uniform vec4[colour_count] red : source_color;
+uniform vec4[colour_count] blue : source_color;
+
+vec4 swap_color(vec4 color) {
+	for (int i = 0; i < colour_count; i ++)
+		if (color == original[i])
+			return colour_index ? blue[i] : red[i];
+	return color;
+}
+
+void fragment() {
+	COLOR = swap_color(texture(TEXTURE, UV));
+}"
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_jrofq"]
+resource_local_to_scene = true
+shader = SubResource("Shader_uj2qm")
+shader_parameter/original = PackedColorArray(0, 0.79607844, 0, 1, 0, 0.4, 0, 1, 0, 0.6156863, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+shader_parameter/red = PackedColorArray(1, 0, 0, 1, 1, 0.47058824, 0, 1, 1, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+shader_parameter/blue = PackedColorArray(0, 0, 0.9843137, 1, 0, 0.52156866, 1, 1, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_amr18"]
+atlas = ExtResource("3_amr18")
 
 [node name="Building" type="Node2D" unique_id=368661231]
 script = ExtResource("1_avus0")
-building_type = "School"
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1124392534]
-material = SubResource("ShaderMaterial_l1bwp")
-texture = ExtResource("3_amr18")
+material = SubResource("ShaderMaterial_jrofq")
+texture = SubResource("AtlasTexture_amr18")
+region_enabled = true
+region_rect = Rect2(0, 0, 256, 256)
