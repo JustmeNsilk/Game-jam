@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://ci21xuu5n0c8a"]
+
+[node name="Game-Jam" type="Node" unique_id=1569792472]
+
+[node name="Map" type="Node2D" parent="." unique_id=1995310775]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1484545091]
