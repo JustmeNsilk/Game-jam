@@ -1,7 +1,18 @@
 [gd_scene format=3 uid="uid://b08yyjtfkudg"]
 
 [ext_resource type="Script" uid="uid://beseydblixp3" path="res://Scripts/building.gd" id="1_avus0"]
+[ext_resource type="Shader" uid="uid://bht477b8tlpdt" path="res://Shader/leaning.gdshader" id="2_uj2qm"]
+[ext_resource type="Texture2D" uid="uid://barq67eed08is" path="res://icon.svg" id="3_amr18"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_l1bwp"]
+shader = ExtResource("2_uj2qm")
+shader_parameter/original = PackedColorArray(0.2784314, 0.54901963, 0.7490196, 1, 0.25490198, 0.2509804, 0.25882354, 1, 0.21176471, 0.23921569, 0.32156864, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+shader_parameter/replace = PackedColorArray(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
 
 [node name="Building" type="Node2D" unique_id=368661231]
 script = ExtResource("1_avus0")
 building_type = "School"
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1124392534]
+material = SubResource("ShaderMaterial_l1bwp")
+texture = ExtResource("3_amr18")

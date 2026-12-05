@@ -1,10 +1,47 @@
 [gd_scene format=3 uid="uid://ci21xuu5n0c8a"]
 
 [ext_resource type="Script" uid="uid://b33c0o5546e7x" path="res://Scripts/root.gd" id="1_i04dx"]
+[ext_resource type="Script" uid="uid://cd24mmljkc3hv" path="res://Scripts/country.gd" id="2_vnucn"]
+[ext_resource type="PackedScene" uid="uid://b08yyjtfkudg" path="res://Scenes/building.tscn" id="3_c3mwy"]
 
 [node name="Game-Jam" type="Node" unique_id=1569792472]
 script = ExtResource("1_i04dx")
 
 [node name="Map" type="Node2D" parent="." unique_id=1995310775]
+
+[node name="West" type="Node2D" parent="Map" unique_id=438509445]
+script = ExtResource("2_vnucn")
+
+[node name="Building1" parent="Map/West" unique_id=368661231 instance=ExtResource("3_c3mwy")]
+
+[node name="Building2" parent="Map/West" unique_id=326823729 instance=ExtResource("3_c3mwy")]
+
+[node name="Building3" parent="Map/West" unique_id=286099904 instance=ExtResource("3_c3mwy")]
+
+[node name="Building4" parent="Map/West" unique_id=692878235 instance=ExtResource("3_c3mwy")]
+building_type = "Military"
+
+[node name="Building5" parent="Map/West" unique_id=1300040839 instance=ExtResource("3_c3mwy")]
+building_type = "Military"
+
+[node name="Building6" parent="Map/West" unique_id=1086587308 instance=ExtResource("3_c3mwy")]
+building_type = "Military"
+
+[node name="Building7" parent="Map/West" unique_id=804206361 instance=ExtResource("3_c3mwy")]
+
+[node name="Building8" parent="Map/West" unique_id=1654387465 instance=ExtResource("3_c3mwy")]
+
+[node name="East" type="Node2D" parent="Map" unique_id=1493310073]
+script = ExtResource("2_vnucn")
+
+[node name="Building1" parent="Map/East" unique_id=1662753776 instance=ExtResource("3_c3mwy")]
+
+[node name="Building2" parent="Map/East" unique_id=2103601959 instance=ExtResource("3_c3mwy")]
+
+[node name="Building3" parent="Map/East" unique_id=1658303131 instance=ExtResource("3_c3mwy")]
+
+[node name="Building4" parent="Map/East" unique_id=1446313795 instance=ExtResource("3_c3mwy")]
+
+[node name="Building5" parent="Map/East" unique_id=416887790 instance=ExtResource("3_c3mwy")]
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1484545091]
