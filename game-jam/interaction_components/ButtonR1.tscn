@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b5pv7edj8s1rk"]
 
-[ext_resource type="Script" uid="uid://d1sklrx4mc5w8" path="res://ButtonR1.gd" id="1_pt1u7"]
+[ext_resource type="Script" uid="uid://d1sklrx4mc5w8" path="res://interaction_components/ButtonR1.gd" id="1_pt1u7"]
 [ext_resource type="Texture2D" uid="uid://dsuk7tstn0b0m" path="res://Assets/Spritesheets/Boutons/spritesheet_Bouton3.png" id="2_n2moo"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_pt1u7"]

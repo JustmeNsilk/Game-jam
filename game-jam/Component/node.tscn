@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://y10wjxerdcma"]
+
+[ext_resource type="Texture2D" uid="uid://cpk4gosx454kv" path="res://Assets/Background/template.png" id="1_sy5k4"]
+
+[sub_resource type="CanvasTexture" id="CanvasTexture_ivc8x"]
+diffuse_texture = ExtResource("1_sy5k4")
+
+[node name="Node" type="Node" unique_id=83462281]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1002754650]
+scale = Vector2(0.6, 0.6)
+texture = SubResource("CanvasTexture_ivc8x")
+offset = Vector2(960, 540)

@@ -1,11 +1,14 @@
 [gd_scene format=3 uid="uid://ci21xuu5n0c8a"]
 
 [ext_resource type="PackedScene" uid="uid://cqtvhpowu1hxg" path="res://interaction_components/ButtonR2.tscn" id="1_28aoi"]
+[ext_resource type="PackedScene" uid="uid://y10wjxerdcma" path="res://Component/node.tscn" id="1_jnlp7"]
 [ext_resource type="PackedScene" uid="uid://b6pnvp36x0itc" path="res://interaction_components/ButtonL1.tscn" id="1_pq8q7"]
 [ext_resource type="PackedScene" uid="uid://dogep4ho2si42" path="res://interaction_components/ButtonL2.tscn" id="1_pyidc"]
 [ext_resource type="PackedScene" uid="uid://b5pv7edj8s1rk" path="res://interaction_components/ButtonR1.tscn" id="1_vvh5c"]
 
 [node name="Game-Jam" type="Node" unique_id=1569792472]
+
+[node name="Node" parent="." unique_id=83462281 instance=ExtResource("1_jnlp7")]
 
 [node name="ButtonR2" parent="." unique_id=1102081041 instance=ExtResource("1_28aoi")]
 
