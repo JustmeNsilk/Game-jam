@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dtimujerfcvy0"
-path="res://.godot/imported/spritesheet_Bouton4.png-be7e255c324800e9bfbe740c397b2d73.ctex"
+uid="uid://b3k8m2x7nleq8"
+path="res://.godot/imported/Spritesheet_Switch_MainToMenu2.png-2e59d98f31967689a7260c87863ad5f7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Spritesheets/Boutons/spritesheet_Bouton4.png"
-dest_files=["res://.godot/imported/spritesheet_Bouton4.png-be7e255c324800e9bfbe740c397b2d73.ctex"]
+source_file="res://Assets/Spritesheets/Transitions_Table/Spritesheet_Switch_MainToMenu2.png"
+dest_files=["res://.godot/imported/Spritesheet_Switch_MainToMenu2.png-2e59d98f31967689a7260c87863ad5f7.ctex"]
 
 [params]
 
