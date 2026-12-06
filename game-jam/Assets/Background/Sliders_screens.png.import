@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://btpfhrsl6wnkw"
-path="res://.godot/imported/Map.png-b68da3a4e331b6a644504f8d182ceeea.ctex"
+uid="uid://chkdbeeiqdio5"
+path="res://.godot/imported/Sliders_screens.png-22f58cc3a0343af9f7b06c1c71251b09.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Background/Map.png"
-dest_files=["res://.godot/imported/Map.png-b68da3a4e331b6a644504f8d182ceeea.ctex"]
+source_file="res://Assets/Background/Sliders_screens.png"
+dest_files=["res://.godot/imported/Sliders_screens.png-22f58cc3a0343af9f7b06c1c71251b09.ctex"]
 
 [params]
 
