@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dogep4ho2si42"]
 
-[ext_resource type="Script" uid="uid://ck5lhittkg3i3" path="res://interaction_components/ButtonL2.gd" id="1_pi1ig"]
+[ext_resource type="Script" uid="uid://dvu2o0nq2ey8n" path="res://interaction_components/AnimButton.gd" id="1_pi1ig"]
 [ext_resource type="Texture2D" uid="uid://c3gkueatw7mpp" path="res://Assets/Spritesheets/Boutons/spritesheet_Bouton2.png" id="2_c2rxr"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_yxok2"]
@@ -68,7 +68,7 @@ animations = [{
 [node name="Node" type="Node" unique_id=760858121]
 script = ExtResource("1_pi1ig")
 
-[node name="AnimatedSpriteButtonL2" type="AnimatedSprite2D" parent="." unique_id=1599730945]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1599730945]
 scale = Vector2(0.6, 0.6)
 sprite_frames = SubResource("SpriteFrames_5c1er")
 animation = &"Press"

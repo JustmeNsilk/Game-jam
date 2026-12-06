@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://84ugxj78bq06"]
+
+[ext_resource type="FontFile" uid="uid://b0dta5ca803x8" path="res://Assets/Font/CONSOLAB.TTF" id="1_0mkps"]
+[ext_resource type="Script" uid="uid://b513o7y5iktwg" path="res://Component/money.gd" id="1_6041y"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_0mkps"]
+font = ExtResource("1_0mkps")
+font_size = 30
+
+[node name="Node2D" type="Node2D" unique_id=455624797]
+script = ExtResource("1_6041y")
+
+[node name="GatheredMoney" type="Label" parent="." unique_id=418529518]
+modulate = Color(0, 0.700219, 0.7895168, 1)
+offset_right = 99.0
+offset_bottom = 31.0
+text = "money.txt"
+label_settings = SubResource("LabelSettings_0mkps")

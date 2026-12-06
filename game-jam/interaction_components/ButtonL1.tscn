@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b6pnvp36x0itc"]
 
-[ext_resource type="Script" uid="uid://baxwslep86tu5" path="res://interaction_components/ButtonL1.gd" id="1_tapgy"]
+[ext_resource type="Script" uid="uid://dvu2o0nq2ey8n" path="res://interaction_components/AnimButton.gd" id="1_tapgy"]
 [ext_resource type="Texture2D" uid="uid://by7ppma8yhy1j" path="res://Assets/Spritesheets/Boutons/spritesheet_Bouton1.png" id="2_wt61h"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_tapgy"]
@@ -68,6 +68,12 @@ animations = [{
 [node name="ButtonL1" type="Node" unique_id=1812233731]
 script = ExtResource("1_tapgy")
 
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1317444576]
+scale = Vector2(0.6, 0.6)
+sprite_frames = SubResource("SpriteFrames_5c1er")
+animation = &"Press"
+offset = Vector2(960, 540)
+
 [node name="Button" type="Button" parent="." unique_id=1813604119]
 modulate = Color(1, 1, 1, 0)
 self_modulate = Color(1, 1, 1, 0)
@@ -75,12 +81,6 @@ offset_left = 88.0
 offset_top = 540.0
 offset_right = 262.0
 offset_bottom = 603.0
-
-[node name="AnimatedSpriteButtonL1" type="AnimatedSprite2D" parent="." unique_id=1317444576]
-scale = Vector2(0.6, 0.6)
-sprite_frames = SubResource("SpriteFrames_5c1er")
-animation = &"Press"
-offset = Vector2(960, 540)
 
 [connection signal="button_down" from="Button" to="." method="_on_button_button_down"]
 [connection signal="button_up" from="Button" to="." method="_on_button_button_up"]
