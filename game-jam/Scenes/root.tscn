@@ -31,50 +31,57 @@ script = ExtResource("2_vnucn")
 [node name="Building1" parent="Map/West" unique_id=368661231 instance=ExtResource("3_c3mwy")]
 position = Vector2(243, 149)
 building_type = "Military"
+leaning_percent = 40.0
 
 [node name="Building2" parent="Map/West" unique_id=326823729 instance=ExtResource("3_c3mwy")]
 position = Vector2(277, 190)
 building_type = "Military"
+leaning_percent = 60.0
 
 [node name="Building3" parent="Map/West" unique_id=286099904 instance=ExtResource("3_c3mwy")]
-position = Vector2(322, 194)
+position = Vector2(322, 204)
 building_type = "Military"
+leaning_percent = 40.0
 
 [node name="Building4" parent="Map/West" unique_id=692878235 instance=ExtResource("3_c3mwy")]
 position = Vector2(379, 243)
 building_type = "Factory"
+leaning_percent = 60.0
 
 [node name="Building5" parent="Map/West" unique_id=954964674 instance=ExtResource("3_c3mwy")]
 position = Vector2(302, 252)
 building_type = "Factory"
+leaning_percent = 60.0
 
 [node name="Building6" parent="Map/West" unique_id=952545069 instance=ExtResource("3_c3mwy")]
 position = Vector2(362, 304)
 building_type = "Factory"
+leaning_percent = 60.0
 
 [node name="Building7" parent="Map/West" unique_id=934209994 instance=ExtResource("3_c3mwy")]
 position = Vector2(346, 358)
 building_type = "Factory"
+leaning_percent = 40.0
 
 [node name="Building8" parent="Map/West" unique_id=141673637 instance=ExtResource("3_c3mwy")]
 position = Vector2(346, 421)
 building_type = "Factory"
-leaning_percent = 61.0
+leaning_percent = 40.0
 
 [node name="Building9" parent="Map/West" unique_id=2058454834 instance=ExtResource("3_c3mwy")]
 position = Vector2(449, 446)
 building_type = "School"
-leaning_percent = 100.0
+leaning_percent = 60.0
 
 [node name="Building10" parent="Map/West" unique_id=1127956395 instance=ExtResource("3_c3mwy")]
-position = Vector2(474, 249)
+position = Vector2(474, 253)
 building_type = "School"
-leaning_percent = 100.0
+leaning_percent = 60.0
 
 [node name="Building11" parent="Map/West" unique_id=1498014257 instance=ExtResource("3_c3mwy")]
 position = Vector2(456, 329)
 building_type = "School"
-leaning_percent = 100.0
+leaning_percent = 40.0
 
 [node name="East" type="Node2D" parent="Map" unique_id=1493310073]
 script = ExtResource("2_vnucn")

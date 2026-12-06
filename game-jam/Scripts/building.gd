@@ -23,13 +23,14 @@ func _process(_delta: float) -> void:
 	if (Time.get_unix_time_from_system() >= next_update && building_type):
 		next_update = Time.get_unix_time_from_system() + update_frequency
 		Callable(self, building_type).call()
+		leaning_percent = clamp(leaning_percent, 0, 100)
 	SPRITE.set_instance_shader_parameter("colour_index", leaning_percent > 50)
 
 func Military() -> void:
 	leaning_percent += randf_range(-swing_speed, (100-leaning_percent)/100*swing_speed)
 
 func Factory() -> void:
-	leaning_percent += (COUNTRY.leaning_percent-50)/50*swing_speed
+	leaning_percent += randf_range(0, (COUNTRY.leaning_percent-50)/50*swing_speed)
 
 func School() -> void:
 	leaning_percent += randf_range(swing_speed, -(leaning_percent)/100*swing_speed)

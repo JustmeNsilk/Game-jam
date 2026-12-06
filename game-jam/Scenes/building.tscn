@@ -37,6 +37,7 @@ atlas = ExtResource("3_amr18")
 script = ExtResource("1_avus0")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1124392534]
+texture_filter = 1
 material = SubResource("ShaderMaterial_jrofq")
 scale = Vector2(0.2, 0.2)
 texture = SubResource("AtlasTexture_amr18")
