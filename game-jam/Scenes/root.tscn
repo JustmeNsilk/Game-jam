@@ -39,7 +39,11 @@ building_type = "Military"
 leaning_percent = 60.0
 
 [node name="Building3" parent="Map/West" unique_id=286099904 instance=ExtResource("3_c3mwy")]
+<<<<<<< HEAD
 position = Vector2(322, 204)
+=======
+position = Vector2(322, 194)
+>>>>>>> e14baa8 (fix: Map texture compression artifacts)
 building_type = "Military"
 leaning_percent = 40.0
 
@@ -74,7 +78,11 @@ building_type = "School"
 leaning_percent = 60.0
 
 [node name="Building10" parent="Map/West" unique_id=1127956395 instance=ExtResource("3_c3mwy")]
+<<<<<<< HEAD
 position = Vector2(474, 253)
+=======
+position = Vector2(474, 249)
+>>>>>>> e14baa8 (fix: Map texture compression artifacts)
 building_type = "School"
 leaning_percent = 60.0
 
