@@ -2,10 +2,8 @@
 
 [ext_resource type="Texture2D" uid="uid://cpk4gosx454kv" path="res://Assets/Background/template.png" id="1_jnlp7"]
 [ext_resource type="PackedScene" uid="uid://84ugxj78bq06" path="res://Component/money.tscn" id="2_l8v81"]
-[ext_resource type="PackedScene" uid="uid://q138gyn88i5u" path="res://Component/InteractiveComponents/buttonL1.tscn" id="3_l8v81"]
-[ext_resource type="PackedScene" uid="uid://dv0h2t3re2w2l" path="res://Component/InteractiveComponents/buttonL2.tscn" id="4_vyht1"]
-[ext_resource type="PackedScene" uid="uid://1qnrie7q74e2" path="res://Component/InteractiveComponents/buttonR1.tscn" id="5_bf3um"]
-[ext_resource type="PackedScene" uid="uid://cx1n13os10w10" path="res://Component/InteractiveComponents/buttonR2.tscn" id="6_huihk"]
+[ext_resource type="Script" uid="uid://o4qvgskb835e" path="res://main_buttons.gd" id="3_vyht1"]
+[ext_resource type="PackedScene" uid="uid://bxibgtmqele6k" path="res://Component/InteractiveComponents/main_buttons.tscn" id="4_28aoi"]
 
 [sub_resource type="CanvasTexture" id="CanvasTexture_5c1er"]
 diffuse_texture = ExtResource("1_jnlp7")
@@ -20,16 +18,11 @@ offset = Vector2(960, 540)
 [node name="Node2D" parent="." unique_id=455624797 instance=ExtResource("2_l8v81")]
 position = Vector2(722, 446)
 
-[node name="MainButtons" type="Node2D" parent="." unique_id=940180530]
+[node name="Buttons" type="Node2D" parent="." unique_id=1255148710]
+script = ExtResource("3_vyht1")
 
-[node name="ButtonL1" parent="MainButtons" unique_id=1812233731 instance=ExtResource("3_l8v81")]
+[node name="MainButtons" parent="Buttons" unique_id=1556011651 instance=ExtResource("4_28aoi")]
 
-[node name="ButtonL2" parent="MainButtons" unique_id=760858121 instance=ExtResource("4_vyht1")]
+[node name="WestButtons" type="Node2D" parent="Buttons" unique_id=166327642]
 
-[node name="ButtonR1" parent="MainButtons" unique_id=723886281 instance=ExtResource("5_bf3um")]
-
-[node name="ButtonR2" parent="MainButtons" unique_id=1102081041 instance=ExtResource("6_huihk")]
-
-[node name="WestButtons" type="Node2D" parent="." unique_id=166327642]
-
-[node name="EastButtons" type="Node2D" parent="." unique_id=355749193]
+[node name="EastButtons" type="Node2D" parent="Buttons" unique_id=355749193]

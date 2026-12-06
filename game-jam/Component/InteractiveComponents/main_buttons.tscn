@@ -1,0 +1,338 @@
+[gd_scene format=3 uid="uid://bxibgtmqele6k"]
+
+[ext_resource type="Script" uid="uid://wwiy363v1gq4" path="res://Component/InteractiveComponents/main_buttons.gd" id="1_3jjuk"]
+[ext_resource type="Script" uid="uid://km3qcgttikd1" path="res://Component/Animations/AnimButton.gd" id="1_k2mqg"]
+[ext_resource type="Texture2D" uid="uid://by7ppma8yhy1j" path="res://Assets/Spritesheets/Boutons/spritesheet_Bouton1.png" id="2_3jjuk"]
+[ext_resource type="Texture2D" uid="uid://c3gkueatw7mpp" path="res://Assets/Spritesheets/Boutons/spritesheet_Bouton2.png" id="3_soyy4"]
+[ext_resource type="Texture2D" uid="uid://dsuk7tstn0b0m" path="res://Assets/Spritesheets/Boutons/spritesheet_Bouton3.png" id="4_ax2jt"]
+[ext_resource type="Texture2D" uid="uid://dtimujerfcvy0" path="res://Assets/Spritesheets/Boutons/spritesheet_Bouton4.png" id="5_w5gri"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tapgy"]
+atlas = ExtResource("2_3jjuk")
+region = Rect2(0, 0, 1920, 1080)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wt61h"]
+atlas = ExtResource("2_3jjuk")
+region = Rect2(1920, 0, 1920, 1080)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0tgx5"]
+atlas = ExtResource("2_3jjuk")
+region = Rect2(3840, 0, 1920, 1080)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ck14n"]
+atlas = ExtResource("2_3jjuk")
+region = Rect2(0, 1080, 1920, 1080)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_51ump"]
+atlas = ExtResource("2_3jjuk")
+region = Rect2(1920, 1080, 1920, 1080)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_770i0"]
+atlas = ExtResource("2_3jjuk")
+region = Rect2(3840, 1080, 1920, 1080)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dcsse"]
+atlas = ExtResource("2_3jjuk")
+region = Rect2(0, 2160, 1920, 1080)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_jqeo3"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tapgy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wt61h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0tgx5")
+}],
+"loop": 0,
+"name": &"Press",
+"speed": 32.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ck14n")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_51ump")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_770i0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dcsse")
+}],
+"loop": 0,
+"name": &"Release",
+"speed": 32.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yxok2"]
+atlas = ExtResource("3_soyy4")
+region = Rect2(0, 0, 1920, 1080)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u62k7"]
+atlas = ExtResource("3_soyy4")
+region = Rect2(1920, 0, 1920, 1080)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4eaia"]
+atlas = ExtResource("3_soyy4")
+region = Rect2(3840, 0, 1920, 1080)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eyokw"]
+atlas = ExtResource("3_soyy4")
+region = Rect2(0, 1080, 1920, 1080)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_41y73"]
+atlas = ExtResource("3_soyy4")
+region = Rect2(1920, 1080, 1920, 1080)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3h37r"]
+atlas = ExtResource("3_soyy4")
+region = Rect2(3840, 1080, 1920, 1080)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u3ofa"]
+atlas = ExtResource("3_soyy4")
+region = Rect2(0, 2160, 1920, 1080)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_t1a4d"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yxok2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u62k7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4eaia")
+}],
+"loop": 0,
+"name": &"Press",
+"speed": 32.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eyokw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_41y73")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3h37r")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u3ofa")
+}],
+"loop": 0,
+"name": &"Release",
+"speed": 32.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pt1u7"]
+atlas = ExtResource("4_ax2jt")
+region = Rect2(0, 0, 1920, 1080)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n2moo"]
+atlas = ExtResource("4_ax2jt")
+region = Rect2(1920, 0, 1920, 1080)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ul85h"]
+atlas = ExtResource("4_ax2jt")
+region = Rect2(3840, 0, 1920, 1080)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vumyn"]
+atlas = ExtResource("4_ax2jt")
+region = Rect2(0, 1080, 1920, 1080)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jwitn"]
+atlas = ExtResource("4_ax2jt")
+region = Rect2(1920, 1080, 1920, 1080)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wbmnj"]
+atlas = ExtResource("4_ax2jt")
+region = Rect2(3840, 1080, 1920, 1080)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c3acw"]
+atlas = ExtResource("4_ax2jt")
+region = Rect2(0, 2160, 1920, 1080)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_0g24g"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pt1u7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n2moo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ul85h")
+}],
+"loop": 0,
+"name": &"Press",
+"speed": 32.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vumyn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jwitn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wbmnj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c3acw")
+}],
+"loop": 0,
+"name": &"Release",
+"speed": 32.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rbrn6"]
+atlas = ExtResource("5_w5gri")
+region = Rect2(0, 0, 1920, 1080)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7bpb1"]
+atlas = ExtResource("5_w5gri")
+region = Rect2(1920, 0, 1920, 1080)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rry0v"]
+atlas = ExtResource("5_w5gri")
+region = Rect2(3840, 0, 1920, 1080)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5floq"]
+atlas = ExtResource("5_w5gri")
+region = Rect2(0, 1080, 1920, 1080)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qx47g"]
+atlas = ExtResource("5_w5gri")
+region = Rect2(1920, 1080, 1920, 1080)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ymuqa"]
+atlas = ExtResource("5_w5gri")
+region = Rect2(3840, 1080, 1920, 1080)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o64lx"]
+atlas = ExtResource("5_w5gri")
+region = Rect2(0, 2160, 1920, 1080)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_e375m"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rbrn6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7bpb1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rry0v")
+}],
+"loop": 0,
+"name": &"Press",
+"speed": 32.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5floq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qx47g")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ymuqa")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o64lx")
+}],
+"loop": 0,
+"name": &"Release",
+"speed": 32.0
+}]
+
+[node name="MainButtons" type="Node2D" unique_id=1556011651]
+script = ExtResource("1_3jjuk")
+
+[node name="ButtonL1" type="Node2D" parent="." unique_id=878667032]
+script = ExtResource("1_k2mqg")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="ButtonL1" unique_id=963713808]
+scale = Vector2(0.6, 0.6)
+sprite_frames = SubResource("SpriteFrames_jqeo3")
+animation = &"Press"
+offset = Vector2(960, 540)
+
+[node name="Button" type="Button" parent="ButtonL1" unique_id=1948427166]
+modulate = Color(1, 1, 1, 0)
+self_modulate = Color(1, 1, 1, 0)
+offset_left = 88.0
+offset_top = 540.0
+offset_right = 262.0
+offset_bottom = 603.0
+
+[node name="ButtonL2" type="Node2D" parent="." unique_id=392992047]
+script = ExtResource("1_k2mqg")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="ButtonL2" unique_id=1860848113]
+scale = Vector2(0.6, 0.6)
+sprite_frames = SubResource("SpriteFrames_t1a4d")
+animation = &"Press"
+offset = Vector2(960, 540)
+
+[node name="Button" type="Button" parent="ButtonL2" unique_id=246856582]
+modulate = Color(1, 1, 1, 0)
+self_modulate = Color(1, 1, 1, 0)
+offset_left = 358.0
+offset_top = 539.0
+offset_right = 517.0
+offset_bottom = 603.0
+
+[node name="ButtonR1" type="Node2D" parent="." unique_id=1995541242]
+script = ExtResource("1_k2mqg")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="ButtonR1" unique_id=885752749]
+scale = Vector2(0.6, 0.6)
+sprite_frames = SubResource("SpriteFrames_0g24g")
+animation = &"Press"
+offset = Vector2(960, 540)
+
+[node name="Button" type="Button" parent="ButtonR1" unique_id=671477537]
+modulate = Color(1, 1, 1, 0)
+self_modulate = Color(1, 1, 1, 0)
+offset_left = 626.0
+offset_top = 543.0
+offset_right = 784.0
+offset_bottom = 605.0
+
+[node name="ButtonR2" type="Node2D" parent="." unique_id=693858822]
+script = ExtResource("1_k2mqg")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="ButtonR2" unique_id=1763630986]
+scale = Vector2(0.6, 0.6)
+sprite_frames = SubResource("SpriteFrames_e375m")
+animation = &"Press"
+offset = Vector2(960, 540)
+
+[node name="Button" type="Button" parent="ButtonR2" unique_id=1105405321]
+modulate = Color(1, 1, 1, 0)
+self_modulate = Color(1, 1, 1, 0)
+offset_left = 882.0
+offset_top = 549.0
+offset_right = 1054.0
+offset_bottom = 604.0
+
+[connection signal="button_down" from="ButtonL1/Button" to="ButtonL1" method="_on_button_button_down"]
+[connection signal="button_up" from="ButtonL1/Button" to="ButtonL1" method="_on_button_button_up"]
+[connection signal="button_pressed" from="ButtonL2" to="." method="_on_west_button_pressed"]
+[connection signal="button_down" from="ButtonL2/Button" to="ButtonL2" method="_on_button_button_down"]
+[connection signal="button_up" from="ButtonL2/Button" to="ButtonL2" method="_on_button_button_up"]
+[connection signal="button_pressed" from="ButtonR1" to="." method="_on_east_button_pressed"]
+[connection signal="button_down" from="ButtonR1/Button" to="ButtonR1" method="_on_button_button_down"]
+[connection signal="button_up" from="ButtonR1/Button" to="ButtonR1" method="_on_button_button_up"]
+[connection signal="button_down" from="ButtonR2/Button" to="ButtonR2" method="_on_button_button_down"]
+[connection signal="button_up" from="ButtonR2/Button" to="ButtonR2" method="_on_button_button_up"]
