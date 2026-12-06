@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://d4bm808ggcod"]
+
+[ext_resource type="PackedScene" uid="uid://q138gyn88i5u" path="res://Component/InteractiveComponents/buttonL1.tscn" id="1_ddhrp"]
+[ext_resource type="Script" uid="uid://wwiy363v1gq4" path="res://Component/InteractiveComponents/main_buttons.gd" id="1_s5nae"]
+[ext_resource type="PackedScene" uid="uid://dv0h2t3re2w2l" path="res://Component/InteractiveComponents/buttonL2.tscn" id="2_chjt3"]
+[ext_resource type="PackedScene" uid="uid://1qnrie7q74e2" path="res://Component/InteractiveComponents/buttonR1.tscn" id="3_s5nae"]
+[ext_resource type="PackedScene" uid="uid://cx1n13os10w10" path="res://Component/InteractiveComponents/buttonR2.tscn" id="4_cte4h"]
+[ext_resource type="PackedScene" uid="uid://y10wjxerdcma" path="res://Component/node.tscn" id="6_cte4h"]
+
+[node name="MainScene" type="Node2D" unique_id=1097188327]
+
+[node name="MainButtons" type="Node2D" parent="." unique_id=3908704]
+script = ExtResource("1_s5nae")
+
+[node name="ButtonL2" parent="MainButtons" unique_id=760858121 instance=ExtResource("2_chjt3")]
+
+[node name="ButtonR2" parent="MainButtons" unique_id=1102081041 instance=ExtResource("4_cte4h")]
+
+[node name="ButtonR1" parent="MainButtons" unique_id=723886281 instance=ExtResource("3_s5nae")]
+
+[node name="ButtonL1" parent="MainButtons" unique_id=1812233731 instance=ExtResource("1_ddhrp")]
+
+[node name="Background" parent="." unique_id=83462281 instance=ExtResource("6_cte4h")]
+
+[node name="Table_Transition" type="AnimatedSprite2D" parent="." unique_id=1455611065]
+
+[node name="WestButtons" type="Node2D" parent="." unique_id=349993164]
+
+[node name="EastButtons" type="Node2D" parent="." unique_id=1905072203]

@@ -9,3 +9,5 @@ func _on_button_button_down() -> void:
 
 func _on_button_button_up() -> void:
 	_anime_sprite.play("Release")
+	if (self.name == "ButtonL2" or self.name == "ButtonR1"):
+		print("TRANSITION!")
