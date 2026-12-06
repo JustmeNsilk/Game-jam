@@ -3,9 +3,8 @@
 [ext_resource type="Script" uid="uid://b33c0o5546e7x" path="res://Scripts/root.gd" id="1_i04dx"]
 [ext_resource type="Shader" uid="uid://0gyvh3yap1w" path="res://Shader/map_shader.gdshader" id="2_c3mwy"]
 [ext_resource type="Script" uid="uid://cd24mmljkc3hv" path="res://Scripts/country.gd" id="2_vnucn"]
-[ext_resource type="Texture2D" uid="uid://btpfhrsl6wnkw" path="res://Assets/Background/Map.png" id="3_4g5cr"]
 [ext_resource type="PackedScene" uid="uid://b08yyjtfkudg" path="res://Scenes/building.tscn" id="3_c3mwy"]
-[ext_resource type="Texture2D" uid="uid://cpk4gosx454kv" path="res://Assets/Background/template.png" id="6_ckhy6"]
+[ext_resource type="Texture2D" uid="uid://74l7vm203yp1" path="res://Assets/Background/template.png" id="6_ckhy6"]
 [ext_resource type="Script" uid="uid://g5o0y88wmm5l" path="res://Scripts/slider.gd" id="6_r3lo5"]
 [ext_resource type="Texture2D" uid="uid://b2rdga3mmpicq" path="res://Assets/Background/slider.png" id="7_qtxxq"]
 
@@ -27,7 +26,6 @@ texture_filter = 1
 material = SubResource("ShaderMaterial_c3mwy")
 position = Vector2(572.14386, 264.5)
 scale = Vector2(1.2089044, 1.2089043)
-texture = ExtResource("3_4g5cr")
 
 [node name="West" type="Node2D" parent="Map" unique_id=438509445]
 script = ExtResource("2_vnucn")

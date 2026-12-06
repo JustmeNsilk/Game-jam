@@ -3,7 +3,6 @@ extends Node
 signal Set_Invest_East(military: float, factory: float, school: float)
 signal Set_Invest_West(military: float, factory: float, school: float)
 
-
 @export var money : float = 1000
 
 @export var cycle_frequency : float = 6
