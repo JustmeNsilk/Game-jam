@@ -1,6 +1,8 @@
 extends Node
 
-signal _Set_Invest(military: float, factory: float, school: float)
+signal Set_Invest_East(military: float, factory: float, school: float)
+signal Set_Invest_West(military: float, factory: float, school: float)
+
 
 @export var money : float = 1000
 
@@ -29,3 +31,28 @@ func Update_Cycle() -> void:
 		money += EAST.profit + WEST.profit
 	money -= EAST.quota + WEST.quota
 	print("Money :", money)
+
+
+func _Invest_Military(country: String, state: bool):
+	if (country == "East"):
+		Set_Invest_East.emit(10 if state else 0, 0, 0)
+	else:
+		Set_Invest_West.emit(10 if state else 0, 0, 0)
+
+func _Invest_Factory_Green(country: String, state: bool):
+	if (country == "East"):
+		Set_Invest_East.emit(0, 10 if state else 0, 0)
+	else:
+		Set_Invest_West.emit(0, 10 if state else 0, 0)
+
+func _Invest_Factory_Red(country: String, state: bool):
+	if (country == "East"):
+		Set_Invest_East.emit(0, -10 if state else 0, 0)
+	else:
+		Set_Invest_West.emit(0, -10 if state else 0, 0)
+
+func _Invest_School(country: String, state: bool):
+	if (country == "East"):
+		Set_Invest_East.emit(0, 0, -10 if state else 0)
+	else:
+		Set_Invest_West.emit(0, 0, -10 if state else 0)
