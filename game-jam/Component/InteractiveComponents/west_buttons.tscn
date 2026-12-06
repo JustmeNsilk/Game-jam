@@ -65,9 +65,9 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_f85w5")
 }],
-"loop": 1,
+"loop": 0,
 "name": &"Release",
-"speed": 5.0
+"speed": 32.0
 }]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_mw0jk"]
@@ -279,9 +279,7 @@ script = ExtResource("1_6o61q")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="ButtonL1" unique_id=1466903344]
 scale = Vector2(0.6, 0.6)
 sprite_frames = SubResource("SpriteFrames_fbny0")
-animation = &"Press"
-frame = 2
-frame_progress = 1.0
+animation = &"Release"
 offset = Vector2(960, 540)
 
 [node name="Button" type="Button" parent="ButtonL1" unique_id=1169651424]
