@@ -6,6 +6,8 @@
 [ext_resource type="Texture2D" uid="uid://btpfhrsl6wnkw" path="res://Assets/Background/Map.png" id="3_4g5cr"]
 [ext_resource type="PackedScene" uid="uid://b08yyjtfkudg" path="res://Scenes/building.tscn" id="3_c3mwy"]
 [ext_resource type="Texture2D" uid="uid://cpk4gosx454kv" path="res://Assets/Background/template.png" id="6_ckhy6"]
+[ext_resource type="Script" uid="uid://g5o0y88wmm5l" path="res://Scripts/slider.gd" id="6_r3lo5"]
+[ext_resource type="Texture2D" uid="uid://b2rdga3mmpicq" path="res://Assets/Background/slider.png" id="7_qtxxq"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_c3mwy"]
 shader = ExtResource("2_c3mwy")
@@ -41,15 +43,7 @@ building_type = "Military"
 leaning_percent = 60.0
 
 [node name="Building3" parent="Map/West" unique_id=286099904 instance=ExtResource("3_c3mwy")]
-<<<<<<< HEAD
-<<<<<<< HEAD
-position = Vector2(322, 204)
-=======
-position = Vector2(322, 194)
->>>>>>> e14baa8 (fix: Map texture compression artifacts)
-=======
 position = Vector2(589, 303)
->>>>>>> d4bd280 (add: Office Overlay & signal endpoints)
 building_type = "Military"
 leaning_percent = 40.0
 
@@ -84,15 +78,7 @@ building_type = "School"
 leaning_percent = 60.0
 
 [node name="Building10" parent="Map/West" unique_id=1127956395 instance=ExtResource("3_c3mwy")]
-<<<<<<< HEAD
-<<<<<<< HEAD
-position = Vector2(474, 253)
-=======
-position = Vector2(474, 249)
->>>>>>> e14baa8 (fix: Map texture compression artifacts)
-=======
 position = Vector2(570, 370)
->>>>>>> d4bd280 (add: Office Overlay & signal endpoints)
 building_type = "School"
 leaning_percent = 60.0
 
@@ -152,9 +138,26 @@ building_type = "School"
 scale = Vector2(0.6, 0.6)
 transform = Transform2D(0.6, 0, 0, 0.6, 0, 0)
 
-[node name="Sprite2D" type="Sprite2D" parent="CanvasLayer" unique_id=504392597]
+[node name="Sliders" type="Node" parent="CanvasLayer" unique_id=1351436723]
+script = ExtResource("6_r3lo5")
+
+[node name="Slider_West" type="Sprite2D" parent="CanvasLayer/Sliders" unique_id=1750610066]
+position = Vector2(319.99994, 100.00001)
+rotation = -0.036322027
+scale = Vector2(0.7754575, 0.77545774)
+texture = ExtResource("7_qtxxq")
+
+[node name="Slider_East" type="Sprite2D" parent="CanvasLayer/Sliders" unique_id=1018964304]
+position = Vector2(1018.3333, 68.33333)
+rotation = 0.042871542
+scale = Vector2(0.7754575, 0.77545774)
+texture = ExtResource("7_qtxxq")
+
+[node name="Office" type="Sprite2D" parent="CanvasLayer" unique_id=504392597]
 texture = ExtResource("6_ckhy6")
 offset = Vector2(960, 540)
 
 [connection signal="Set_Invest_East" from="." to="Map/East" method="_Set_Invest"]
 [connection signal="Set_Invest_West" from="." to="Map/West" method="_Set_Invest"]
+[connection signal="Update_Slider" from="Map/West" to="CanvasLayer/Sliders" method="_Update_Slider_West"]
+[connection signal="Update_Slider" from="Map/East" to="CanvasLayer/Sliders" method="_Update_Slider_East"]

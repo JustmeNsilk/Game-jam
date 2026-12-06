@@ -1,5 +1,7 @@
 extends Node2D
 
+signal Update_Slider(float)
+
 @export var profit : float = 100
 @export var profit_temp : float = 1.2
 
@@ -19,6 +21,7 @@ func _ready() -> void:
 
 func _process(delta: float) -> void:
 	leaning_percent = Get_Leaning_Percent()
+	Update_Slider.emit(leaning_percent)
 	if (invest_dict["Military"] or invest_dict["Factory"] or invest_dict["School"]):
 		Invest_Buildings(delta)
 
