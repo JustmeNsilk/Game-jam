@@ -5,5 +5,5 @@ extends Node2D
 var gathered_money = 10000
 
 
-func _process(delta: float) -> void:
+func _process(_delta: float) -> void:
 	_label.text = str(gathered_money) + "$"

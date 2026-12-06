@@ -1,28 +1,31 @@
 [gd_scene format=3 uid="uid://ci21xuu5n0c8a"]
 
-[ext_resource type="Texture2D" uid="uid://cpk4gosx454kv" path="res://Assets/Background/template.png" id="1_jnlp7"]
+[ext_resource type="PackedScene" uid="uid://dyrjgwyaggfvg" path="res://Component/background.tscn" id="1_28aoi"]
+[ext_resource type="PackedScene" uid="uid://d2n4hrk5pbk8y" path="res://Component/Animations/TableFlip.tscn" id="2_jnlp7"]
 [ext_resource type="PackedScene" uid="uid://84ugxj78bq06" path="res://Component/money.tscn" id="2_l8v81"]
-[ext_resource type="Script" uid="uid://o4qvgskb835e" path="res://main_buttons.gd" id="3_vyht1"]
 [ext_resource type="PackedScene" uid="uid://bxibgtmqele6k" path="res://Component/InteractiveComponents/main_buttons.tscn" id="4_28aoi"]
-
-[sub_resource type="CanvasTexture" id="CanvasTexture_5c1er"]
-diffuse_texture = ExtResource("1_jnlp7")
+[ext_resource type="Script" uid="uid://wwiy363v1gq4" path="res://Component/InteractiveComponents/main_buttons.gd" id="4_vyht1"]
+[ext_resource type="PackedScene" uid="uid://crkxodjyhcwts" path="res://Component/InteractiveComponents/east_buttons.tscn" id="5_jnlp7"]
+[ext_resource type="PackedScene" uid="uid://cn3qpe37vsvut" path="res://Component/InteractiveComponents/west_buttons.tscn" id="7_bf3um"]
 
 [node name="Game-Jam" type="Node" unique_id=1569792472]
 
-[node name="Background" type="Sprite2D" parent="." unique_id=634940125]
-scale = Vector2(0.6, 0.6)
-texture = SubResource("CanvasTexture_5c1er")
-offset = Vector2(960, 540)
+[node name="Background" parent="." unique_id=1040909464 instance=ExtResource("1_28aoi")]
 
-[node name="Node2D" parent="." unique_id=455624797 instance=ExtResource("2_l8v81")]
-position = Vector2(722, 446)
+[node name="RotationAim" parent="." unique_id=1774269957 instance=ExtResource("2_jnlp7")]
+
+[node name="Money counter" parent="." unique_id=455624797 instance=ExtResource("2_l8v81")]
+position = Vector2(505, 439)
 
 [node name="Buttons" type="Node2D" parent="." unique_id=1255148710]
-script = ExtResource("3_vyht1")
+script = ExtResource("4_vyht1")
 
 [node name="MainButtons" parent="Buttons" unique_id=1556011651 instance=ExtResource("4_28aoi")]
 
-[node name="WestButtons" type="Node2D" parent="Buttons" unique_id=166327642]
+[node name="EastButtons" parent="Buttons" unique_id=681677276 instance=ExtResource("5_jnlp7")]
+script = null
 
-[node name="EastButtons" type="Node2D" parent="Buttons" unique_id=355749193]
+[node name="WestButtons" parent="Buttons" unique_id=847069468 instance=ExtResource("7_bf3um")]
+
+[connection signal="flip_table_main" from="Buttons/MainButtons" to="RotationAim" method="_on_main_buttons_flip_table_main"]
+[connection signal="switch_buttons" from="Buttons/MainButtons" to="Buttons" method="_on_main_buttons_switch_buttons"]

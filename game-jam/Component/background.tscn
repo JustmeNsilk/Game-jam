@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://dyrjgwyaggfvg"]
+
+[ext_resource type="Texture2D" uid="uid://74l7vm203yp1" path="res://Assets/Background/template.png" id="1_1mlky"]
+[ext_resource type="Texture2D" uid="uid://b1s7p3yofsfe1" path="res://Assets/Background/Side_screens000.png" id="2_gm86p"]
+[ext_resource type="Texture2D" uid="uid://b2nr5rdg55fpo" path="res://Assets/Background/Money_screens.png" id="3_ychhr"]
+
+[sub_resource type="CanvasTexture" id="CanvasTexture_5c1er"]
+diffuse_texture = ExtResource("1_1mlky")
+
+[sub_resource type="CanvasTexture" id="CanvasTexture_05fke"]
+diffuse_texture = ExtResource("2_gm86p")
+
+[sub_resource type="CanvasTexture" id="CanvasTexture_ficeh"]
+diffuse_texture = ExtResource("3_ychhr")
+
+[node name="Background" type="Node2D" unique_id=1040909464]
+
+[node name="First baground" type="Sprite2D" parent="." unique_id=1283856887]
+scale = Vector2(0.6, 0.6)
+texture = SubResource("CanvasTexture_5c1er")
+offset = Vector2(960, 540)
+
+[node name="Side Screens" type="Sprite2D" parent="." unique_id=1719237386]
+scale = Vector2(0.6, 0.6)
+texture = SubResource("CanvasTexture_05fke")
+offset = Vector2(960, 540)
+
+[node name="MoneyScreen" type="Sprite2D" parent="." unique_id=1334438163]
+scale = Vector2(0.6, 0.6)
+texture = SubResource("CanvasTexture_ficeh")
+offset = Vector2(960, 540)
