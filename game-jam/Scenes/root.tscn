@@ -3,15 +3,15 @@
 [ext_resource type="Script" uid="uid://b33c0o5546e7x" path="res://Scripts/root.gd" id="1_i04dx"]
 [ext_resource type="Shader" uid="uid://0gyvh3yap1w" path="res://Shader/map_shader.gdshader" id="2_c3mwy"]
 [ext_resource type="Script" uid="uid://cd24mmljkc3hv" path="res://Scripts/country.gd" id="2_vnucn"]
-[ext_resource type="Texture2D" uid="uid://barq67eed08is" path="res://icon.svg" id="3_4g5cr"]
+[ext_resource type="Texture2D" uid="uid://hbnr4enihmgx" path="res://Assets/Background/Map.png" id="3_4g5cr"]
 [ext_resource type="PackedScene" uid="uid://b08yyjtfkudg" path="res://Scenes/building.tscn" id="3_c3mwy"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_c3mwy"]
 shader = ExtResource("2_c3mwy")
-shader_parameter/original_east = PackedColorArray(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
-shader_parameter/original_west = PackedColorArray(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
-shader_parameter/red = PackedColorArray(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
-shader_parameter/blue = PackedColorArray(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+shader_parameter/original_east = PackedColorArray(1, 0, 0, 1, 0.8156863, 0, 0, 1, 0.5568628, 0, 0, 1, 0.39607844, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0)
+shader_parameter/original_west = PackedColorArray(0, 1, 0, 1, 0, 0.8156863, 0, 1, 0, 0.5568628, 0, 1, 0, 0.32156864, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0)
+shader_parameter/red = PackedColorArray(1, 0, 0, 1, 1, 0.5019608, 0, 1, 1, 0, 0.50980395, 1, 1, 0.5019608, 0.5137255, 1, 0, 0, 0, 0, 0, 0, 0, 0)
+shader_parameter/blue = PackedColorArray(0, 0, 1, 1, 0.4862745, 0, 1, 1, 0, 0.5019608, 1, 1, 0.4862745, 0.5019608, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0)
 
 [node name="Game-Jam" type="Node" unique_id=1569792472]
 script = ExtResource("1_i04dx")
@@ -19,54 +19,60 @@ script = ExtResource("1_i04dx")
 [node name="Map" type="Node2D" parent="." unique_id=1995310775]
 
 [node name="Sprite2D" type="Sprite2D" parent="Map" unique_id=753691967]
+texture_filter = 1
 material = SubResource("ShaderMaterial_c3mwy")
-position = Vector2(126, 395)
+position = Vector2(596, 319)
+scale = Vector2(1.7089041, 1.7089041)
 texture = ExtResource("3_4g5cr")
 
 [node name="West" type="Node2D" parent="Map" unique_id=438509445]
 script = ExtResource("2_vnucn")
 
 [node name="Building1" parent="Map/West" unique_id=368661231 instance=ExtResource("3_c3mwy")]
-position = Vector2(361, 229)
+position = Vector2(243, 149)
 building_type = "Military"
 
 [node name="Building2" parent="Map/West" unique_id=326823729 instance=ExtResource("3_c3mwy")]
-position = Vector2(577, 280)
+position = Vector2(277, 190)
 building_type = "Military"
 
 [node name="Building3" parent="Map/West" unique_id=286099904 instance=ExtResource("3_c3mwy")]
+position = Vector2(322, 194)
 building_type = "Military"
 
 [node name="Building4" parent="Map/West" unique_id=692878235 instance=ExtResource("3_c3mwy")]
-position = Vector2(799, 167)
+position = Vector2(379, 243)
 building_type = "Factory"
 
 [node name="Building5" parent="Map/West" unique_id=954964674 instance=ExtResource("3_c3mwy")]
+position = Vector2(302, 252)
 building_type = "Factory"
 
 [node name="Building6" parent="Map/West" unique_id=952545069 instance=ExtResource("3_c3mwy")]
+position = Vector2(362, 304)
 building_type = "Factory"
 
 [node name="Building7" parent="Map/West" unique_id=934209994 instance=ExtResource("3_c3mwy")]
+position = Vector2(346, 358)
 building_type = "Factory"
 
 [node name="Building8" parent="Map/West" unique_id=141673637 instance=ExtResource("3_c3mwy")]
-position = Vector2(290, 309)
+position = Vector2(346, 421)
 building_type = "Factory"
 leaning_percent = 61.0
 
 [node name="Building9" parent="Map/West" unique_id=2058454834 instance=ExtResource("3_c3mwy")]
-position = Vector2(127, 82)
+position = Vector2(449, 446)
 building_type = "School"
 leaning_percent = 100.0
 
 [node name="Building10" parent="Map/West" unique_id=1127956395 instance=ExtResource("3_c3mwy")]
-position = Vector2(464, 149)
+position = Vector2(474, 249)
 building_type = "School"
 leaning_percent = 100.0
 
 [node name="Building11" parent="Map/West" unique_id=1498014257 instance=ExtResource("3_c3mwy")]
-position = Vector2(542, 335)
+position = Vector2(456, 329)
 building_type = "School"
 leaning_percent = 100.0
 
@@ -74,36 +80,47 @@ leaning_percent = 100.0
 script = ExtResource("2_vnucn")
 
 [node name="Building1" parent="Map/East" unique_id=1662753776 instance=ExtResource("3_c3mwy")]
+position = Vector2(628, 168)
 building_type = "Military"
 
 [node name="Building2" parent="Map/East" unique_id=2103601959 instance=ExtResource("3_c3mwy")]
+position = Vector2(724, 172)
 building_type = "Military"
 
 [node name="Building3" parent="Map/East" unique_id=1658303131 instance=ExtResource("3_c3mwy")]
+position = Vector2(704, 230)
 building_type = "Military"
 
 [node name="Building4" parent="Map/East" unique_id=1446313795 instance=ExtResource("3_c3mwy")]
+position = Vector2(784, 356)
 building_type = "Factory"
 
 [node name="Building5" parent="Map/East" unique_id=1199747060 instance=ExtResource("3_c3mwy")]
+position = Vector2(702, 404)
 building_type = "Factory"
 
 [node name="Building6" parent="Map/East" unique_id=1909955692 instance=ExtResource("3_c3mwy")]
+position = Vector2(700, 320)
 building_type = "Factory"
 
 [node name="Building7" parent="Map/East" unique_id=780801491 instance=ExtResource("3_c3mwy")]
+position = Vector2(878, 216)
 building_type = "Factory"
 
 [node name="Building8" parent="Map/East" unique_id=1370507848 instance=ExtResource("3_c3mwy")]
+position = Vector2(946, 368)
 building_type = "Factory"
 
 [node name="Building9" parent="Map/East" unique_id=1376223524 instance=ExtResource("3_c3mwy")]
+position = Vector2(926, 448)
 building_type = "School"
 
 [node name="Building10" parent="Map/East" unique_id=929808920 instance=ExtResource("3_c3mwy")]
+position = Vector2(880, 414)
 building_type = "School"
 
 [node name="Building11" parent="Map/East" unique_id=2047436189 instance=ExtResource("3_c3mwy")]
+position = Vector2(868, 312)
 building_type = "School"
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1484545091]

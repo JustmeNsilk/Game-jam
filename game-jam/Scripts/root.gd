@@ -8,6 +8,9 @@ extends Node
 @onready var EAST : Node2D = $Map/East
 @onready var WEST : Node2D = $Map/West
 
+func _ready() -> void:
+	$Map/Sprite2D.set_instance_shader_parameter("east_colour", EAST.leaning_blue)
+	$Map/Sprite2D.set_instance_shader_parameter("west_colour", WEST.leaning_blue)
 
 func _process(_delta: float) -> void:
 	if (Time.get_unix_time_from_system() >= next_cycle):
