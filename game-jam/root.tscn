@@ -1,38 +1,11 @@
 [gd_scene format=3 uid="uid://ci21xuu5n0c8a"]
 
-[ext_resource type="PackedScene" uid="uid://cqtvhpowu1hxg" path="res://interaction_components/ButtonR2.tscn" id="1_28aoi"]
 [ext_resource type="PackedScene" uid="uid://y10wjxerdcma" path="res://Component/node.tscn" id="1_jnlp7"]
-[ext_resource type="PackedScene" uid="uid://b6pnvp36x0itc" path="res://interaction_components/ButtonL1.tscn" id="1_pq8q7"]
-[ext_resource type="PackedScene" uid="uid://dogep4ho2si42" path="res://interaction_components/ButtonL2.tscn" id="1_pyidc"]
-[ext_resource type="PackedScene" uid="uid://b5pv7edj8s1rk" path="res://interaction_components/ButtonR1.tscn" id="1_vvh5c"]
 [ext_resource type="PackedScene" uid="uid://84ugxj78bq06" path="res://Component/money.tscn" id="2_l8v81"]
-
-[sub_resource type="GDScript" id="GDScript_l8v81"]
-script/source = "extends Node
-
-@onready var _anime_sprite = $AnimatedSprite2D
-
-
-func _on_button_button_down() -> void:
-	_anime_sprite.play(\"Press\")
-
-func _on_button_button_up() -> void:
-	_anime_sprite.play(\"Release\")
-"
-
-[sub_resource type="GDScript" id="GDScript_vyht1"]
-script/source = "extends Node
-
-@onready var _animated_sprite = $AnimatedSprite2D
-
-
-func _on_button_button_down() -> void:
-	_animated_sprite.play(\"Press\")
-
-
-func _on_button_button_up() -> void:
-	_animated_sprite.play(\"Release\")
-"
+[ext_resource type="PackedScene" uid="uid://q138gyn88i5u" path="res://Component/InteractiveComponents/buttonL1.tscn" id="3_l8v81"]
+[ext_resource type="PackedScene" uid="uid://dv0h2t3re2w2l" path="res://Component/InteractiveComponents/buttonL2.tscn" id="4_vyht1"]
+[ext_resource type="PackedScene" uid="uid://1qnrie7q74e2" path="res://Component/InteractiveComponents/buttonR1.tscn" id="5_bf3um"]
+[ext_resource type="PackedScene" uid="uid://cx1n13os10w10" path="res://Component/InteractiveComponents/buttonR2.tscn" id="6_huihk"]
 
 [node name="Game-Jam" type="Node" unique_id=1569792472]
 
@@ -41,16 +14,14 @@ position = Vector2(721, 448)
 
 [node name="Background" parent="." unique_id=83462281 instance=ExtResource("1_jnlp7")]
 
-[node name="ButtonR2" parent="." unique_id=1102081041 instance=ExtResource("1_28aoi")]
-
-[node name="ButtonR1" parent="." unique_id=723886281 instance=ExtResource("1_vvh5c")]
-script = SubResource("GDScript_l8v81")
-
-[node name="ButtonL2" parent="." unique_id=760858121 instance=ExtResource("1_pyidc")]
-script = SubResource("GDScript_vyht1")
-
-[node name="ButtonL1" parent="." unique_id=1812233731 instance=ExtResource("1_pq8q7")]
-
 [node name="Map" type="Node2D" parent="." unique_id=1995310775]
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1484545091]
+
+[node name="ButtonL1" parent="." unique_id=1812233731 instance=ExtResource("3_l8v81")]
+
+[node name="ButtonL2" parent="." unique_id=760858121 instance=ExtResource("4_vyht1")]
+
+[node name="ButtonR1" parent="." unique_id=723886281 instance=ExtResource("5_bf3um")]
+
+[node name="ButtonR2" parent="." unique_id=1102081041 instance=ExtResource("6_huihk")]

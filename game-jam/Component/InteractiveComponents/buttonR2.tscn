@@ -1,34 +1,34 @@
-[gd_scene format=3 uid="uid://cqtvhpowu1hxg"]
+[gd_scene format=3 uid="uid://cx1n13os10w10"]
 
-[ext_resource type="Script" uid="uid://dvu2o0nq2ey8n" path="res://interaction_components/AnimButton.gd" id="1_bhnym"]
-[ext_resource type="Texture2D" uid="uid://dtimujerfcvy0" path="res://Assets/Spritesheets/Boutons/spritesheet_Bouton4.png" id="2_pdvyf"]
+[ext_resource type="Script" uid="uid://km3qcgttikd1" path="res://Component/Animations/AnimButton.gd" id="1_mtcuo"]
+[ext_resource type="Texture2D" uid="uid://dtimujerfcvy0" path="res://Assets/Spritesheets/Boutons/spritesheet_Bouton4.png" id="2_1clg2"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_rbrn6"]
-atlas = ExtResource("2_pdvyf")
+atlas = ExtResource("2_1clg2")
 region = Rect2(0, 0, 1920, 1080)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_7bpb1"]
-atlas = ExtResource("2_pdvyf")
+atlas = ExtResource("2_1clg2")
 region = Rect2(1920, 0, 1920, 1080)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_rry0v"]
-atlas = ExtResource("2_pdvyf")
+atlas = ExtResource("2_1clg2")
 region = Rect2(3840, 0, 1920, 1080)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_5floq"]
-atlas = ExtResource("2_pdvyf")
+atlas = ExtResource("2_1clg2")
 region = Rect2(0, 1080, 1920, 1080)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_qx47g"]
-atlas = ExtResource("2_pdvyf")
+atlas = ExtResource("2_1clg2")
 region = Rect2(1920, 1080, 1920, 1080)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ymuqa"]
-atlas = ExtResource("2_pdvyf")
+atlas = ExtResource("2_1clg2")
 region = Rect2(3840, 1080, 1920, 1080)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_o64lx"]
-atlas = ExtResource("2_pdvyf")
+atlas = ExtResource("2_1clg2")
 region = Rect2(0, 2160, 1920, 1080)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_5c1er"]
@@ -65,8 +65,8 @@ animations = [{
 "speed": 32.0
 }]
 
-[node name="Node" type="Node" unique_id=1102081041]
-script = ExtResource("1_bhnym")
+[node name="ButtonR2" type="Node" unique_id=1102081041]
+script = ExtResource("1_mtcuo")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=361934855]
 scale = Vector2(0.6, 0.6)
