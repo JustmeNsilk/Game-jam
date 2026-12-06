@@ -23,9 +23,12 @@ script = ExtResource("4_vyht1")
 [node name="MainButtons" parent="Buttons" unique_id=1556011651 instance=ExtResource("4_28aoi")]
 
 [node name="EastButtons" parent="Buttons" unique_id=681677276 instance=ExtResource("5_jnlp7")]
-script = null
 
 [node name="WestButtons" parent="Buttons" unique_id=847069468 instance=ExtResource("7_bf3um")]
 
 [connection signal="flip_table_main" from="Buttons/MainButtons" to="RotationAim" method="_on_main_buttons_flip_table_main"]
 [connection signal="switch_buttons" from="Buttons/MainButtons" to="Buttons" method="_on_main_buttons_switch_buttons"]
+[connection signal="flip_table_east" from="Buttons/EastButtons" to="RotationAim" method="_on_east_buttons_flip_table_east"]
+[connection signal="switch_buttons" from="Buttons/EastButtons" to="Buttons" method="_on_main_buttons_switch_buttons"]
+[connection signal="flip_table_east" from="Buttons/WestButtons" to="RotationAim" method="_on_west_buttons_flip_table"]
+[connection signal="switch_buttons" from="Buttons/WestButtons" to="Buttons" method="_on_main_buttons_switch_buttons"]

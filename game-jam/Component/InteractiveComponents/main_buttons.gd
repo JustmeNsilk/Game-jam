@@ -16,9 +16,6 @@ func _ready() -> void:
 	_hide_buttons()
 
 
-func _process(_delta: float) -> void:
-	pass
-
 func _hide_buttons() -> void:
 	if (!main_active):
 		_main_buttons.hide()

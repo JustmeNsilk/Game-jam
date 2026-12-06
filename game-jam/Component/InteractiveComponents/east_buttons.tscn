@@ -7,7 +7,6 @@
 [ext_resource type="Texture2D" uid="uid://m20vmc0iqull" path="res://Assets/Spritesheets/Boutons/Menu1/Spritesheet_Menu1_Bouton3.png" id="4_rcu2o"]
 [ext_resource type="Texture2D" uid="uid://3dveixfmjy0r" path="res://Assets/Spritesheets/Boutons/Menu1/Spritesheet_Menu1_Bouton4.png" id="5_d30lo"]
 [ext_resource type="Texture2D" uid="uid://y5u6tm7cda10" path="res://Assets/Spritesheets/Boutons/Bouton_return.png" id="6_bntj5"]
-[ext_resource type="Script" uid="uid://b84f2ptr3wwb0" path="res://Component/InteractiveComponents/reset.gd" id="7_rcu2o"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_gl5dv"]
 atlas = ExtResource("2_jbu8x")
@@ -66,9 +65,9 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_f85w5")
 }],
-"loop": 1,
+"loop": 0,
 "name": &"Release",
-"speed": 5.0
+"speed": 32.0
 }]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_mw0jk"]
@@ -267,7 +266,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_17wuj")
 }],
-"loop": 1,
+"loop": 0,
 "name": &"default",
 "speed": 32.0
 }]
@@ -281,7 +280,7 @@ script = ExtResource("1_t4wuc")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="ButtonL1" unique_id=1466903344]
 scale = Vector2(0.6, 0.6)
 sprite_frames = SubResource("SpriteFrames_fbny0")
-animation = &"Release"
+animation = &"Press"
 offset = Vector2(960, 540)
 
 [node name="Button" type="Button" parent="ButtonL1" unique_id=1169651424]
@@ -348,7 +347,6 @@ offset_bottom = 555.0
 metadata/_edit_use_anchors_ = true
 
 [node name="Reset" type="Node2D" parent="." unique_id=1385748936]
-script = ExtResource("7_rcu2o")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Reset" unique_id=871336424]
 scale = Vector2(0.6, 0.6)
@@ -375,5 +373,4 @@ offset_bottom = 635.0
 [connection signal="button_pressed" from="ButtonR2" to="." method="_on_button_r_2_button_pressed"]
 [connection signal="button_down" from="ButtonR2/Button" to="ButtonR2" method="_on_button_button_down"]
 [connection signal="button_up" from="ButtonR2/Button" to="ButtonR2" method="_on_button_button_up"]
-[connection signal="button_pressed" from="Reset" to="." method="_on_reset_button_pressed"]
-[connection signal="button_up" from="Reset/Button" to="Reset" method="_on_button_button_up"]
+[connection signal="pressed" from="Reset/Button" to="." method="_on_button_pressed"]
